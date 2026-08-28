@@ -1,0 +1,6 @@
+{
+  "name": "Collaborative Python IDE & Terminal",
+  "description": "Real-time collaborative Python IDE with interactive terminal input, matplotlib plot visualization, colorama ANSI styling, multi-user sync, live cursors, chat, micropip package manager, and Pyodide WebAssembly runtime.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
